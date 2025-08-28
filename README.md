@@ -1,0 +1,2 @@
+# gerador-de-senhas
+Sequenciador de senhas do Batman com React Native. DIO.
